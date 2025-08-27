@@ -1,0 +1,14 @@
+D:\OOP\PD\Week04Task01\bin\Debug\Week04Task01.exe.config
+D:\OOP\PD\Week04Task01\bin\Debug\Week04Task01.exe
+D:\OOP\PD\Week04Task01\bin\Debug\Week04Task01.pdb
+D:\OOP\PD\Week04Task01\obj\Debug\Week04Task01.csproj.AssemblyReference.cache
+D:\OOP\PD\Week04Task01\obj\Debug\Week04Task01.csproj.CoreCompileInputs.cache
+D:\OOP\PD\Week04Task01\obj\Debug\Week04Task01.exe
+D:\OOP\PD\Week04Task01\obj\Debug\Week04Task01.pdb
+D:\OOPS\week4\pd4\PD\Week04Task01\bin\Debug\Week04Task01.exe.config
+D:\OOPS\week4\pd4\PD\Week04Task01\bin\Debug\Week04Task01.exe
+D:\OOPS\week4\pd4\PD\Week04Task01\bin\Debug\Week04Task01.pdb
+D:\OOPS\week4\pd4\PD\Week04Task01\obj\Debug\Week04Task01.csproj.AssemblyReference.cache
+D:\OOPS\week4\pd4\PD\Week04Task01\obj\Debug\Week04Task01.csproj.CoreCompileInputs.cache
+D:\OOPS\week4\pd4\PD\Week04Task01\obj\Debug\Week04Task01.exe
+D:\OOPS\week4\pd4\PD\Week04Task01\obj\Debug\Week04Task01.pdb

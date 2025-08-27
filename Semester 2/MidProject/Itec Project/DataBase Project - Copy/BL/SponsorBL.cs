@@ -1,0 +1,23 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace DataBase_Project.BL
+{
+   public class SponsorBL
+    {
+        public int id { get; set; }
+        public string name { get; set; }
+        public string contact { get; set; }
+
+
+        public SponsorBL(int id, string name, string contact)
+        {
+            this.id = id;
+            this.name = name;
+            this.contact = contact;
+        }
+    }
+}

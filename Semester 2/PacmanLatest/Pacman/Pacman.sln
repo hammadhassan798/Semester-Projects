@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pacman", "Pacman.csproj", "{44D79DB9-B8F4-4CA0-B1E6-18E9ED06EE25}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PacmanDLL", "..\PacmanDLL\PacmanDLL.csproj", "{77F88D8B-483B-43FF-9B5E-3E8971C3A575}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GamePill", "..\..\GamePill\GamePill.csproj", "{95D200D7-9663-4CF6-B223-6618F137359C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{44D79DB9-B8F4-4CA0-B1E6-18E9ED06EE25}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44D79DB9-B8F4-4CA0-B1E6-18E9ED06EE25}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44D79DB9-B8F4-4CA0-B1E6-18E9ED06EE25}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44D79DB9-B8F4-4CA0-B1E6-18E9ED06EE25}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77F88D8B-483B-43FF-9B5E-3E8971C3A575}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77F88D8B-483B-43FF-9B5E-3E8971C3A575}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77F88D8B-483B-43FF-9B5E-3E8971C3A575}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77F88D8B-483B-43FF-9B5E-3E8971C3A575}.Release|Any CPU.Build.0 = Release|Any CPU
+		{95D200D7-9663-4CF6-B223-6618F137359C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{95D200D7-9663-4CF6-B223-6618F137359C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{95D200D7-9663-4CF6-B223-6618F137359C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{95D200D7-9663-4CF6-B223-6618F137359C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

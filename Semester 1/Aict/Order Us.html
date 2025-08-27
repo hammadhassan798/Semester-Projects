@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant - Order Now</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        footer {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #333;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.footer-section {
+    max-width: 250px;
+    padding: 10px;
+}
+
+.footer-section h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #f4f4f4;
+}
+
+.footer-section p, .footer-section a {
+    color: #ddd;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    color: #aaa;
+}
+
+.social-link {
+    color: #ddd;
+    margin-right: 8px;
+    transition: color 0.3s;
+}
+
+.social-link:hover {
+    color: #f4f4f4;
+}
+
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+            color: #333;
+            overflow-x: hidden;
+            transition: background 0.3s ease;
+        }
+
+        header {
+            background: linear-gradient(90deg, #333, #666);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding-top: 10px;
+        }
+
+        nav ul li {
+            font-size: larger;
+        }
+
+        nav ul li a {
+            color: #f4f4f4;
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #777;
+            color: #fff;
+        }
+
+        .order-section {
+            padding: 60px 20px;
+            text-align: center;
+            background-color: #fff;
+            border-radius: 12px;
+            margin: 40px auto;
+            max-width: 700px;
+            box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 1s ease;
+        }
+
+        h1 {
+            font-size: 36px;
+            color: #333;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        #logo {
+            width: 150px;
+            margin: 20px 0;
+            opacity: 0.9;
+            transition: opacity 0.3s ease;
+        }
+
+        #logo:hover {
+            opacity: 1;
+        }
+
+        .order-form {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+            background: #fefefe;
+            animation: slideUp 1s ease;
+        }
+
+        .order-form label {
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .order-form input,
+        .order-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            box-shadow: inset 0px 1px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .order-form input:focus,
+        .order-form textarea:focus {
+            border-color: #444;
+            box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .order-form button {
+            width: 100%;
+            padding: 14px;
+            background-color: #333;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .order-form button:hover {
+            background-color: #444;
+            transform: translateY(-3px);
+            box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #333;
+            color: #fff;
+            margin-top: 20px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+            
+        }
+        .order-form button:hover {
+    background-color: #555;
+    animation: move 2s linear infinite;
+}
+@keyframes move {
+    0%{
+        background-color: white;
+    }
+   40%{
+        padding-bottom: 50px;
+
+    }
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">HUNGRY_HAVEN</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Order Now</a></li>
+                <li><a href="#">Blogs</a></li>
+                <li><a href="#">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="order-section">
+        <h1>Order Now</h1>
+        <img id="logo" src="logo.jpg" alt="Restaurant Logo">
+        <form action="#" method="POST" class="order-form" onsubmit="return confirmOrder();">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Your Phone Number" required>
+
+            <label for="order">Your Order</label>
+            <textarea id="order" name="order" placeholder="Enter your order details" rows="5" required></textarea>
+
+            <button type="submit">Place Order</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 HUNGRY_HAVEN. All rights reserved.</p>
+        <footer>
+            <div class="footer-container">
+                <div class="footer-section about">
+                    <h2>About Us</h2>
+                   <b> <p>Welcome to HUNGRY_HAVEN, where we serve delicious food made with love and fresh ingredients. Join us for a memorable dining experience!</p></b>
+                </div>
+                <div class="footer-section contact">
+                    <h2>Contact Information</h2>
+                  <b>  <p><strong>Address:</strong> ADMIN BLOCK GOOL CHAKAR UET LAHORE </p>
+                    <p><strong>Phone:</strong> 03262502752</p>
+                    <p><strong>Email:</strong> contact@HUNGRY_HAVEN.com</p></b>
+                </div>
+                <div class="footer-section social">
+                    <h2>Follow Us</h2><br>
+                   <B> <a href="#" class="social-link">Facebook</a> | <BR></BR>
+                    <a href="#" class="social-link">Instagram</a> | <BR></BR>
+                    <a href="#" class="social-link">Twitter</a></B>
+                </div>
+            </div>
+            <p>&copy;&nbsp; 2024 HUNGRY HAVENS. All rights reserved.</p>
+        </footer>
+        
+    </footer>
+
+    <script>
+        function confirmOrder() {
+            return confirm("Are you sure you want to place this order?");
+        }
+    </script>
+</body>
+</html>

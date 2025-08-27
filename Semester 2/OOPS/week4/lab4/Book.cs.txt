@@ -1,0 +1,99 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Week04Task01
+{
+    internal class Book
+    {
+        public string title;
+        public List<string> authors = new List<string>();
+        public string publisher;
+        public string isbn;
+        public int price;
+        public int stock;
+        public int authorCount = 0;
+       
+        public void showTitle()
+        {
+            Console.WriteLine("Title: " + title);
+        }
+        public void setTitle()
+        {
+            Console.Write("Enter new title: ");
+            title = Console.ReadLine();
+        }
+        public bool matchTitle(string title)
+        {
+            if (this.title == title)
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
+        }
+        public void showStock()
+        {
+            Console.WriteLine("Items in stock: " + stock);
+        }
+        public void setStock()
+        {
+            Console.Write("Enter Stock: ");
+            stock = int.Parse(Console.ReadLine());
+        }
+        public void showPublisher()
+        {
+            Console.WriteLine("Publisher: " + publisher);
+        }
+        public void setPublisher()
+        {
+            Console.Write("Enter the name of Puhblisher: ");
+            publisher = Console.ReadLine();
+        }
+        public void showISBN()
+        {
+            Console.WriteLine("ISBN: " + isbn);
+        }
+        public void setISBN()
+        {
+            Console.Write("Enter ISBN: ");
+            isbn = Console.ReadLine();
+        }
+        public void showAuthor()
+        {
+            Console.Write("Author: ");
+            foreach(string name in authors)
+            {
+                Console.WriteLine(name);
+            }
+        }
+        public void setAuthor()
+        {
+            string temp;
+            if (authors.Count < 4)
+            {
+                Console.Write("Enter name of Author: ");
+                temp = Console.ReadLine();
+                authors.Add(temp);
+                authorCount++;
+            }
+            else
+            {
+                Console.WriteLine("MAX Authors reached...");
+            }
+        }
+        public void showPrice()
+        {
+            Console.WriteLine("Price: " + price);
+        }
+        public void setPrice()
+        {
+            Console.Write("Enter Price: ");
+            price = int.Parse(Console.ReadLine());
+        }
+    }
+}

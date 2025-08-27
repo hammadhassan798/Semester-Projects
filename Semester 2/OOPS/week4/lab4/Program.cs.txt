@@ -1,0 +1,238 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.Design;
+using System.Globalization;
+using System.Linq;
+using System.Runtime.InteropServices;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Week04Task01
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Book[] books = new Book[100];
+            List<Member> members = new List<Member>();
+            int option, bookIdx = 0, totalSales = 0;
+
+            do
+            {
+                Console.Clear();
+                option = menu();
+                if (option == 1)
+                {
+                    Console.Clear();
+                    books[bookIdx] = AddBook();
+                    bookIdx++;
+                }
+                else if (option == 2)
+                {
+                    Console.Clear();
+                    Console.Write("Enter Title to search: ");
+                    string titlee = Console.ReadLine();
+                    int i;
+                    for (i = 0; i < bookIdx; i++)
+                    {
+                        if (books[i].matchTitle(titlee))
+                        {
+                            showBook(books[i]);
+                            Console.WriteLine();
+                            Console.WriteLine("Press any key to continue...");
+                            Console.ReadKey();
+                        }
+                    }
+                }
+                else if (option == 3)
+                {
+                    Console.Write("Enter ISBN to search: ");
+                    string isbn = Console.ReadLine();
+                    int i;
+                    for (i = 0; i < bookIdx; i++)
+                    {
+                        if (books[i].isbn == isbn)
+                        {
+                            showBook(books[i]);
+                            Console.WriteLine();
+                            Console.WriteLine("Press any key to continue...");
+                            Console.ReadKey();
+                        }
+                    }
+                }
+                else if (option == 4)
+                {
+                    Console.Clear();
+                    Console.Write("Enter Title to search: ");
+                    string titlee = Console.ReadLine();
+                    int i;
+                    for (i = 0; i < bookIdx; i++)
+                    {
+                        if (books[i].matchTitle(titlee))
+                        {
+                            showBook(books[i]);
+                            Console.WriteLine();
+                            Console.Write("Enter the updated no of copies: ");
+                            int copies = int.Parse(Console.ReadLine());
+                            books[i].stock = copies;
+                            Console.WriteLine();
+                            Console.WriteLine("Press any key to continue...");
+                            Console.ReadKey();
+                        }
+                    }
+
+                }
+                else if (option == 5)
+                {
+                    Console.Clear();
+                    members.Add(AddMember(members));
+                }
+                else if (option == 6)
+                {
+                    Console.Clear();
+                    Console.Write("Enter Member name to search: ");
+                    string name = Console.ReadLine();
+                    foreach(Member member in members)
+                    {
+                        if (member.name == name)
+                        {
+                            member.showName();
+                            member.showMemberID();
+                            member.showBookBought();
+                            member.showMoneySpent();
+                            Console.ReadKey();
+                        }
+                    }
+                }
+                else if (option == 7)
+                {
+                    Console.Clear();
+                    Console.Write("Enter Member name to Update: ");
+                    string name = Console.ReadLine();
+                    foreach (Member member in members)
+                    {
+                        if (member.name == name)
+                        {
+                            showMembers(members);
+                            Console.WriteLine();
+                            Console.Write("Enter new name: ");
+                            string tempName = Console.ReadLine();
+                            Console.Write("Enter new member ID: ");
+                            string tempID = Console.ReadLine();
+                            member.name = tempName;
+                            member.memberID = tempID;
+                            Console.ReadKey();
+                        }
+                    }
+                }
+                else if (option == 8)
+                {
+                    Console.Clear();
+                    Console.Write("Enter member name");
+                    string tempname = Console.ReadLine();
+                    Console.Write("Enter member ID: ");
+                    string tempID = Console.ReadLine();
+                    foreach( Member member in members)
+                    {
+                        if (member.name == tempname && member.memberID == tempID)
+                        {
+                            Console.Clear();
+                            displayAllBooks(books,bookIdx);
+                            Console.WriteLine();
+                            Console.Write("Enter title of book to buy: ");
+                            string title = Console.ReadLine();
+
+                            for(int  i = 0; i < bookIdx; i++)
+                            {
+                                if (books[i].title == title)
+                                {
+                                    Console.Write("Enter the amount: ");
+                                    int amount = int.Parse(Console.ReadLine());
+                                    member.moneySpent += amount * books[i].price;
+                                    member.bookCount += amount;
+                                    totalSales += amount * books[i].price;
+                                }
+                            }
+                            Console.ReadKey();
+                        }
+                    }
+                    
+                }
+                else if (option == 9)
+                {
+                    Console.Clear();
+                    Console.WriteLine("Total sales: " + totalSales);
+                    Console.WriteLine();
+                    Console.WriteLine("Total number of members: " + members.Count);
+                    Console.ReadKey();
+                }
+
+            }
+            while (option != 10);
+        }
+        static int menu()
+        {
+            Console.WriteLine("----Main Menu----");
+            Console.WriteLine("1. Add a Book");
+            Console.WriteLine("2. Search Book by Title");
+            Console.WriteLine("3. Search Book by ISBN");
+            Console.WriteLine("4. Update no of Copies of a Book");
+            Console.WriteLine("5. Add a member");
+            Console.WriteLine("6. Search a member");
+            Console.WriteLine("7. Update member information");
+            Console.WriteLine("8. Purchase a Book");
+            Console.WriteLine("9. Display Total Sales and Membership Stats");
+            Console.WriteLine("10. Exit");
+            Console.Write("Enter Your Option: ");
+            int option = int.Parse(Console.ReadLine());
+            return option;
+        }
+        static Book AddBook()
+        {
+            Book temp = new Book();
+            temp.setTitle();
+            temp.setPublisher();
+            temp.setAuthor();
+            temp.setISBN();
+            temp.setPrice();
+            temp.setStock();
+            return temp;
+        }
+        static void showBook(Book item)
+        {
+            item.showTitle();
+            item.showAuthor();
+            item.showISBN();
+            item.showPrice();
+            item.showStock();
+        }
+        static void displayAllBooks(Book[] books, int bookIdx)
+        {
+            for(int i = 0; i < bookIdx; i++)
+            {
+                showBook(books[i]);
+                Console.WriteLine();
+            }
+        }
+        static Member AddMember(List<Member> members)
+        {
+            Console.Write("Enter Member Name: ");
+            string name = Console.ReadLine();
+            Console.Write("Enter Member ID: ");
+            string id = Console.ReadLine();
+            Member temp = new Member(name,id);
+            return temp;
+        }
+        static void showMembers(List<Member> members)
+        {
+            foreach (Member temp in members)
+            {
+                temp.showName();
+                temp.showMemberID();
+                temp.showBookBought();
+                temp.showMoneySpent();
+                Console.WriteLine();
+            }
+        }
+    }
+}

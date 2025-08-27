@@ -1,0 +1,28 @@
+D:\OOPS\week3\PD3\DataBase Project\bin\Debug\net8.0-windows\DataBase Project.exe
+D:\OOPS\week3\PD3\DataBase Project\bin\Debug\net8.0-windows\DataBase Project.deps.json
+D:\OOPS\week3\PD3\DataBase Project\bin\Debug\net8.0-windows\DataBase Project.runtimeconfig.json
+D:\OOPS\week3\PD3\DataBase Project\bin\Debug\net8.0-windows\DataBase Project.dll
+D:\OOPS\week3\PD3\DataBase Project\bin\Debug\net8.0-windows\DataBase Project.pdb
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase_Project.Form1.resources
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase Project.csproj.GenerateResource.cache
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase Project.GeneratedMSBuildEditorConfig.editorconfig
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase Project.AssemblyInfoInputs.cache
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase Project.AssemblyInfo.cs
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase Project.csproj.CoreCompileInputs.cache
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase Project.dll
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\refint\DataBase Project.dll
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase Project.pdb
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase Project.genruntimeconfig.cache
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\ref\DataBase Project.dll
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase_Project.Properties.Resources.resources
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase_Project.SignIN.resources
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase_Project.SignUP.resources
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase_Project.AdminMainPage.resources
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase_Project.Committee.resources
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase_Project.Edition.resources
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase_Project.Event.resources
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase_Project.Finanace.resources
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase_Project.Participant.resources
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase_Project.Report.resources
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase_Project.Venue.resources
+D:\OOPS\week3\PD3\DataBase Project\obj\Debug\net8.0-windows\DataBase Project.csproj.AssemblyReference.cache

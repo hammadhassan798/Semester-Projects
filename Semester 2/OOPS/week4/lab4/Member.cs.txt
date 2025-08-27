@@ -1,0 +1,39 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Week04Task01
+{
+    internal class Member
+    {
+        public string name;
+        public string memberID;
+        public List<Book> booksBought;
+        public int bookCount = 0;
+        public float moneyInBank = 0;
+        public float moneySpent = 0;
+        public Member(string name, string memberID)
+        {
+            this.name = name;
+            this.memberID = memberID;
+        }
+        public void showName()
+        {
+            Console.WriteLine("Name of Member: " + name);
+        }
+        public void showMoneySpent()
+        {
+            Console.WriteLine("Money Spent: " + moneySpent);
+        }
+        public void showMemberID()
+        {
+            Console.WriteLine("MemberID: " + memberID);
+        }
+        public void showBookBought()
+        {
+            Console.WriteLine("Books Bought: " + bookCount);
+        }
+    }
+}

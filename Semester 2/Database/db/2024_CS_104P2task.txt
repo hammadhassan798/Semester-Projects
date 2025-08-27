@@ -1,0 +1,49 @@
+Q1
+Select ProductName From products where Price >=25 AND Price<=98
+***
+
+
+Q2
+Select CONCAT(FirstName,' ',LastName) AS FullName FROM employees where notes Like '%French%';
+***
+
+
+Q3
+Select FirstName,LastName From employees where notes Like '%psychology%'
+***
+
+
+Q4
+Select CustomerName,Country From customers where City='London'
+***
+
+
+Q5
+Select OrderID,EmployeeID,ShipperID From orders where EmployeeID is not null
+***
+
+
+Q6
+Select SupplierName, SupplierID From suppliers where SupplierID >=5 ANd SupplierID <=15
+***
+
+
+Q7
+Select ProductName From products where Unit Like '%bottles%'
+***
+
+
+Q8
+Select ProductName ,Price From products where ProductName Like 'C%'
+***
+
+
+Q9
+Select ProductName From products where Unit Like '%box%'
+***
+
+
+Q10
+Select City From customers where Country='Germany'
+***
+

@@ -1,0 +1,7 @@
+D:\OOPS\lab2\ATM\bin\Debug\ATM.exe.config
+D:\OOPS\lab2\ATM\bin\Debug\ATM.exe
+D:\OOPS\lab2\ATM\bin\Debug\ATM.pdb
+D:\OOPS\lab2\ATM\obj\Debug\ATM.csproj.AssemblyReference.cache
+D:\OOPS\lab2\ATM\obj\Debug\ATM.csproj.CoreCompileInputs.cache
+D:\OOPS\lab2\ATM\obj\Debug\ATM.exe
+D:\OOPS\lab2\ATM\obj\Debug\ATM.pdb

@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|c:\\users\\hammad\\onedrive\\aict assingment3\\desktop\\pacmanpiller\\pacman\\pacman\\gamecharacter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|solutionrelative:pacman\\gamecharacter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\pacman\\horizontalghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|solutionrelative:pacman\\horizontalghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\pacman\\verticalghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|solutionrelative:pacman\\verticalghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\pacman\\randomghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|solutionrelative:pacman\\randomghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\pacman\\smartghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|solutionrelative:pacman\\smartghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91DD2C99-FB62-41F2-8EEA-2C5323CE56E5}|PacmanLogic\\PacmanLogic.csproj|C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\pacmanlogic\\maze.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91DD2C99-FB62-41F2-8EEA-2C5323CE56E5}|PacmanLogic\\PacmanLogic.csproj|solutionrelative:pacmanlogic\\maze.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\pacman\\ghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|solutionrelative:pacman\\ghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\pacman\\maze.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|solutionrelative:pacman\\maze.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\pacman\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|solutionrelative:pacman\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\pacman\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBFB7A8B-6591-49C0-AFB6-CE6B3C182606}|PacMan\\PacMan.csproj|solutionrelative:pacman\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3fd5e0cc-709a-4f8c-94c3-7f0f8dff5bb2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Maze.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacmanLogic\\Maze.cs",
+              "RelativeDocumentMoniker": "PacmanLogic\\Maze.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacmanLogic\\Maze.cs",
+              "RelativeToolTip": "PacmanLogic\\Maze.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwDIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T02:54:29.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\Game.cs",
+              "RelativeDocumentMoniker": "PacMan\\Game.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\Game.cs",
+              "RelativeToolTip": "PacMan\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T16:27:04.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Maze.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\Maze.cs",
+              "RelativeDocumentMoniker": "PacMan\\Maze.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\Maze.cs",
+              "RelativeToolTip": "PacMan\\Maze.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T16:01:45.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SmartGhost.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\SmartGhost.cs",
+              "RelativeDocumentMoniker": "PacMan\\SmartGhost.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\SmartGhost.cs",
+              "RelativeToolTip": "PacMan\\SmartGhost.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAB2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T16:00:02.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RandomGhost.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\RandomGhost.cs",
+              "RelativeDocumentMoniker": "PacMan\\RandomGhost.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\RandomGhost.cs",
+              "RelativeToolTip": "PacMan\\RandomGhost.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T15:59:27.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VerticalGhost.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\VerticalGhost.cs",
+              "RelativeDocumentMoniker": "PacMan\\VerticalGhost.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\VerticalGhost.cs",
+              "RelativeToolTip": "PacMan\\VerticalGhost.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T15:58:37.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HorizontalGhost.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\HorizontalGhost.cs",
+              "RelativeDocumentMoniker": "PacMan\\HorizontalGhost.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\HorizontalGhost.cs",
+              "RelativeToolTip": "PacMan\\HorizontalGhost.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T15:57:00.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Ghost.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\Ghost.cs",
+              "RelativeDocumentMoniker": "PacMan\\Ghost.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\Ghost.cs",
+              "RelativeToolTip": "PacMan\\Ghost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T15:50:21.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameCharacter.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\GameCharacter.cs",
+              "RelativeDocumentMoniker": "PacMan\\GameCharacter.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\GameCharacter.cs",
+              "RelativeToolTip": "PacMan\\GameCharacter.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAA/wBoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T15:48:05.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\Program.cs",
+              "RelativeDocumentMoniker": "PacMan\\Program.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\aict assingment3\\Desktop\\PacmanPiller\\PacMan\\PacMan\\Program.cs",
+              "RelativeToolTip": "PacMan\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T15:46:32.313Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

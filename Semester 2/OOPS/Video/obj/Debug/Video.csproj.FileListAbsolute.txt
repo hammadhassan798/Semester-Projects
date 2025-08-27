@@ -1,0 +1,7 @@
+D:\OOPS\db\Video\bin\Debug\Video.exe.config
+D:\OOPS\db\Video\bin\Debug\Video.exe
+D:\OOPS\db\Video\bin\Debug\Video.pdb
+D:\OOPS\db\Video\obj\Debug\Video.csproj.AssemblyReference.cache
+D:\OOPS\db\Video\obj\Debug\Video.csproj.CoreCompileInputs.cache
+D:\OOPS\db\Video\obj\Debug\Video.exe
+D:\OOPS\db\Video\obj\Debug\Video.pdb

@@ -1,0 +1,65 @@
+Q1
+Select employees.EmployeeID,concat(employees.FirstName,employees.lastname) as EmployeeName,shippers.ShipperID,shippers.ShipperName from employees cross join shippers
+***
+
+
+Q2
+Select customers.CustomerID,customers.CustomerName,shippers.ShipperID,shippers.ShipperName from customers cross join shippers where left(customers.customerName,3)=left(shippers.shipperName,3)
+***
+
+
+Q3
+Select distinct e1.employeeID as Employee1ID,e1.FirstName as Employee1Name, e2.employeeID as Employee2ID,e2.FirstName as Employee2Name from employees e1 join employees e2 on e1.EmployeeID<=e2.EmployeeID
+***
+
+
+Q4
+SELECT  CONCAT(Employees.FirstName, Employees.LastName) AS EmployeeName, Orders.OrderID,Customers.CustomerName,Products.ProductName,OrderDetails.Quantity,Shippers.ShipperName FROM  Employees JOIN Orders ON Employees.EmployeeID = Orders.EmployeeID JOIN Customers ON Customers.CustomerID = Orders.CustomerID JOIN OrderDetails ON OrderDetails.OrderID = Orders.OrderID JOIN Products ON Products.ProductID = OrderDetails.ProductID JOIN Shippers ON Shippers.ShipperID = Orders.ShipperID
+***
+
+
+Q5
+Select products.ProductID,products.ProductName,categories.CategoryName,suppliers.SupplierName From  products join categories on products.CategoryID =categories.CategoryID join suppliers on suppliers.SupplierID=products.SupplierID left join orderdetails on products.ProductID=orderdetails.productID  where orderdetails.productid is null
+***
+
+
+Q6
+Select distinct employees.EmployeeID,concat(employees.FirstName,employees.lastname) as EmployeeName From employees left join orders on employees.EmployeeID=orders.EmployeeID  where month(orders.orderdate)<6
+***
+
+Q7
+Select orders.OrderID,customers.CustomerID,customers.CustomerName,employees.EmployeeID, concat(employees.Firstname,employees.Lastname) as EmployeeName From orders  join employees on orders.EmployeeID=employees.EmployeeID  join customers on orders.CustomerID=customers.CustomerID 
+***
+
+
+Q8
+Select customers.CustomerID,customers.CustomerName,COALESCE(orders.OrderID, 'No Order Placed') AS OrderID From customers left join orders on customers.CustomerID=orders.CustomerID
+***
+
+
+Q9
+select orders.OrderID,customers.CustomerID,customers.CustomerName,extract(hour from orders.orderdate) as OrderHour From customers join orders on (customers.CustomerID=orders.OrderID )and(extract(hour from orders.orderdate)<9 or extract(hour from orders.orderdate)>17)
+***
+
+
+Q10
+SELECT DISTINCT p.ProductID, p.ProductName, e1.EmployeeID AS Employee1ID, CONCAT(e1.FirstName,' ',e1.LastName) AS Employee1Name, e2.EmployeeID AS Employee2ID, CONCAT(e2.FirstName,' ',e2.LastName) AS Employee2Name FROM products AS p JOIN orderdetails AS od1 ON p.ProductID = od1.ProductID JOIN orderdetails AS od2 ON p.ProductID = od2.ProductID JOIN orders AS o1 ON od1.OrderID = o1.OrderID JOIN orders AS o2 ON od2.OrderID = o2.OrderID JOIN employees AS e1 ON o1.EmployeeID = e1.EmployeeID JOIN employees AS e2 ON o2.EmployeeID = e2.EmployeeID WHERE e1.EmployeeID < e2.EmployeeID
+***
+
+
+Q11
+Select distinct suppliers.SupplierID,suppliers.SupplierName from suppliers left join products on suppliers.SupplierID=products.SupplierID
+***
+
+
+Q12
+Select distinct customers.customerId,customers.customerName from customers left join orders on customers.CustomerID=orders.CustomerID where orders.CustomerID is null
+***
+
+Q13
+Select e1.customerid as Customer1ID,e1.customerName as Customer1Name,e2.customerid as Customer2ID,e2.customerName as Customer2Name,orders.OrderDate from customers e1 join customers e2 join orders on e1.CustomerID=orders.CustomerID where (e1.CustomerID <= e2.CustomerID)
+***
+
+
+Q14
+SELECT distinct customers.CustomerID, customers.CustomerName, t1.EmployeeID AS Employee1ID, CONCAT(t1.FirstName,' ', t1.LastName) AS Employee1Name, t2.EmployeeID AS Employee2ID, CONCAT(t2.FirstName,' ', t2.LastName) AS Employee2Name FROM Orders o1 JOIN Employees t1 ON o1.EmployeeID = t1.EmployeeID JOIN Orders o2 ON o1.CustomerID = o2.CustomerID JOIN Employees t2 ON o2.EmployeeID = t2.EmployeeID JOIN Customers ON o1.CustomerID = customers.CustomerID WHERE t1.EmployeeID < t2.EmployeeID and o1.CustomerID = o2.CustomerID

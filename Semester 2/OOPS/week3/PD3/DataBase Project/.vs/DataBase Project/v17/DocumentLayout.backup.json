@@ -1,0 +1,545 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OOPS\\week3\\PD3\\DataBase Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|D:\\OOPS\\week3\\PD3\\DataBase Project\\signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\signin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:signin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\committee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:committee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|D:\\OOPS\\week3\\PD3\\DataBase Project\\adminmainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:adminmainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\adminmainpage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:adminmainpage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|D:\\OOPS\\week3\\PD3\\DataBase Project\\committee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:committee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|D:\\OOPS\\week3\\PD3\\DataBase Project\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\report.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:report.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\committee.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:committee.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|D:\\OOPS\\week3\\PD3\\DataBase Project\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\venue.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:venue.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|D:\\OOPS\\week3\\PD3\\DataBase Project\\venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\signup.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:signup.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|D:\\OOPS\\week3\\PD3\\DataBase Project\\participant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:participant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\participant.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:participant.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|D:\\OOPS\\week3\\PD3\\DataBase Project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|D:\\OOPS\\week3\\PD3\\DataBase Project\\finanace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:finanace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\finanace.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:finanace.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|D:\\OOPS\\week3\\PD3\\DataBase Project\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\event.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:event.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|D:\\OOPS\\week3\\PD3\\DataBase Project\\edition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:edition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\edition.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:edition.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\finanace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:finanace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\edition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:edition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\adminmainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:adminmainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\participant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:participant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|d:\\oops\\week3\\pd3\\database project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase Project.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3fd5e0cc-709a-4f8c-94c3-7f0f8dff5bb2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Committee.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Committee.cs",
+              "RelativeDocumentMoniker": "Committee.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Committee.cs",
+              "RelativeToolTip": "Committee.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAywEIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T10:34:41.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SignIN.Designer.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\SignIN.Designer.cs",
+              "RelativeDocumentMoniker": "SignIN.Designer.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\SignIN.Designer.cs",
+              "RelativeToolTip": "SignIN.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T10:49:58.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminMainPage.cs [Design]",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\AdminMainPage.cs",
+              "RelativeDocumentMoniker": "AdminMainPage.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\AdminMainPage.cs [Design]",
+              "RelativeToolTip": "AdminMainPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T10:16:40.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SignIN.cs [Design]",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\SignIN.cs",
+              "RelativeDocumentMoniker": "SignIN.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\SignIN.cs [Design]",
+              "RelativeToolTip": "SignIN.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T13:45:54.376Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SignIN.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\SignIN.cs",
+              "RelativeDocumentMoniker": "SignIN.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\SignIN.cs",
+              "RelativeToolTip": "SignIN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T16:23:50.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminMainPage.Designer.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\AdminMainPage.Designer.cs",
+              "RelativeDocumentMoniker": "AdminMainPage.Designer.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\AdminMainPage.Designer.cs",
+              "RelativeToolTip": "AdminMainPage.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T16:21:47.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Committee.cs [Design]",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Committee.cs",
+              "RelativeDocumentMoniker": "Committee.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Committee.cs [Design]",
+              "RelativeToolTip": "Committee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T10:34:00.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Report.cs [Design]",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Report.cs",
+              "RelativeDocumentMoniker": "Report.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Report.cs [Design]",
+              "RelativeToolTip": "Report.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T10:42:10.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Report.Designer.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Report.Designer.cs",
+              "RelativeDocumentMoniker": "Report.Designer.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Report.Designer.cs",
+              "RelativeToolTip": "Report.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T16:43:12.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Committee.Designer.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Committee.Designer.cs",
+              "RelativeDocumentMoniker": "Committee.Designer.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Committee.Designer.cs",
+              "RelativeToolTip": "Committee.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T16:37:06.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SignUP.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\SignUP.cs",
+              "RelativeDocumentMoniker": "SignUP.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\SignUP.cs",
+              "RelativeToolTip": "SignUP.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAEwBoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T04:32:45.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Venue.cs [Design]",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Venue.cs",
+              "RelativeDocumentMoniker": "Venue.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Venue.cs [Design]",
+              "RelativeToolTip": "Venue.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T10:47:30.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SignUP.cs [Design]",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\SignUP.cs",
+              "RelativeDocumentMoniker": "SignUP.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\SignUP.cs [Design]",
+              "RelativeToolTip": "SignUP.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T04:24:06.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Venue.Designer.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Venue.Designer.cs",
+              "RelativeDocumentMoniker": "Venue.Designer.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Venue.Designer.cs",
+              "RelativeToolTip": "Venue.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T16:44:04.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SignUP.Designer.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\SignUP.Designer.cs",
+              "RelativeDocumentMoniker": "SignUP.Designer.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\SignUP.Designer.cs",
+              "RelativeToolTip": "SignUP.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T09:23:41.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Participant.cs [Design]",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Participant.cs",
+              "RelativeDocumentMoniker": "Participant.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Participant.cs [Design]",
+              "RelativeToolTip": "Participant.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T08:59:28.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Participant.Designer.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Participant.Designer.cs",
+              "RelativeDocumentMoniker": "Participant.Designer.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Participant.Designer.cs",
+              "RelativeToolTip": "Participant.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T10:20:50.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T09:47:57.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T13:36:14.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Finanace.cs [Design]",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Finanace.cs",
+              "RelativeDocumentMoniker": "Finanace.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Finanace.cs [Design]",
+              "RelativeToolTip": "Finanace.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T10:46:05.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Finanace.Designer.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Finanace.Designer.cs",
+              "RelativeDocumentMoniker": "Finanace.Designer.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Finanace.Designer.cs",
+              "RelativeToolTip": "Finanace.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T16:42:25.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Event.cs [Design]",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Event.cs",
+              "RelativeDocumentMoniker": "Event.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Event.cs [Design]",
+              "RelativeToolTip": "Event.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T10:37:39.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Event.Designer.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Event.Designer.cs",
+              "RelativeDocumentMoniker": "Event.Designer.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Event.Designer.cs",
+              "RelativeToolTip": "Event.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T16:42:11.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Edition.cs [Design]",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Edition.cs",
+              "RelativeDocumentMoniker": "Edition.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Edition.cs [Design]",
+              "RelativeToolTip": "Edition.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T10:28:16.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Edition.Designer.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Edition.Designer.cs",
+              "RelativeDocumentMoniker": "Edition.Designer.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Edition.Designer.cs",
+              "RelativeToolTip": "Edition.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T16:41:24.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Finanace.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Finanace.cs",
+              "RelativeDocumentMoniker": "Finanace.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Finanace.cs",
+              "RelativeToolTip": "Finanace.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAIA0wBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T16:46:21.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Edition.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Edition.cs",
+              "RelativeDocumentMoniker": "Edition.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Edition.cs",
+              "RelativeToolTip": "Edition.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAD4vyEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T16:46:44.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AdminMainPage.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\AdminMainPage.cs",
+              "RelativeDocumentMoniker": "AdminMainPage.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\AdminMainPage.cs",
+              "RelativeToolTip": "AdminMainPage.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAD4v0wAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T10:18:53.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Event.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Event.cs",
+              "RelativeDocumentMoniker": "Event.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Event.cs",
+              "RelativeToolTip": "Event.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAIA0wBwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T10:38:02.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Participant.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Participant.cs",
+              "RelativeDocumentMoniker": "Participant.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Participant.cs",
+              "RelativeToolTip": "Participant.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAWwCsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T09:07:00.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Report.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Report.cs",
+              "RelativeDocumentMoniker": "Report.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Report.cs",
+              "RelativeToolTip": "Report.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAWwBcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T16:45:54.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Venue.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Venue.cs",
+              "RelativeDocumentMoniker": "Venue.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Venue.cs",
+              "RelativeToolTip": "Venue.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAWwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T16:44:18.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\OOPS\\week3\\PD3\\DataBase Project\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAIAwwAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T09:54:57.02Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

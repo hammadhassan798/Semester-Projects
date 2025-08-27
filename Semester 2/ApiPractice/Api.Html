@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApiConcept</title>
+</head>
+<body>
+    <h1>ApiConcept</h1>
+    <p>This is a simple HTML page to demonstrate the ApiConcept.</p>
+    <p>Feel free to modify and expand this template as needed.</p>
+        <div id="user-info">Loading user...</div>
+
+    
+    <script>
+        const data="https://randomuser.me/api/";
+        const connection=new XMLHttpRequest();
+        connection.open("Get",data);
+        connection.onreadystatechange=function()
+        {
+            if (connection.readyState === 4) 
+            {
+                const response = JSON.parse(connection.responseText);
+                if (connection.status === 200) 
+                {
+                    console.log("Success:", response);
+                    document.getElementById("user-info").innerHTML = `
+                        <h2>User Information</h2>
+                        <p><strong>Name:</strong> ${response.results[0].name.first} ${response.results[0].name.last}</p>
+                        <p><strong>Email:</strong> ${response.results[0].email}</p>
+                        <p><strong>City:</strong> ${response.results[0].location.city}</p>
+                        <p><strong>Country:</strong> ${response.results[0].location.country}</p>
+                        <p><strong>Phone:</strong> ${response.results[0].phone}</p>
+                        <img src="${response.results[0].picture.large}" alt="User Picture">
+                    `;
+                    console.log(response.results[0].name.first);
+                    console.log(response.results[0].name.last);
+                    console.log(response.results[0].email);
+                    console.log(response.results[0].location.city);
+                    console.log(response.results[0].location.country);
+                    console.log(response.results[0].phone);
+                    console.log(response.results[0].picture.large);
+                } 
+                else 
+                {
+                    console.error("Error:", connection.status, response);
+                }
+
+            }
+        }
+        connection.send();
+
+    </script>
+    
+</body>
+</html>

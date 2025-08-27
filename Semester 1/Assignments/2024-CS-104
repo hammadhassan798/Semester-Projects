@@ -1,0 +1,90 @@
+Q1
+Select customers.country,count(customers.customerId) as Total_Customers from customers Group by customers.country
+***
+
+
+Q2
+select products.CategoryID,categories.CategoryName ,count(products.CategoryID) as Total_Products from categories natural join products Group by products.CategoryID
+***
+
+
+Q3
+Select employees.Employeeid,employees.LastName,count(orders.EmployeeID) as Total_Orders from employees natural join orders Group by orders.EmployeeID
+***
+
+
+Q4
+Select products.ProductID,products.ProductName,sum(orderdetails.quantity) as Total_Quantity From products natural join orderdetails group by orderdetails.ProductID
+***
+
+
+Q5
+Select shippers.ShipperID,shippers.ShipperName,count(orders.shipperid) as Total_Orders from shippers natural join orders group by orders.ShipperID
+***
+
+
+Q6
+select orders.CustomerID,customers.CustomerName,count(orders.customerid) as Total_Orders from customers natural join orders group by orders.CustomerID having Total_Orders>5
+***
+
+
+Q7
+Select orderdetails.ProductID,products.ProductName,avg(orderdetails.Quantity) as Avg_Quantity from orderdetails natural join products group by orderdetails.ProductID
+***
+
+
+Q8
+Select  products.ProductID,products.ProductName,sum(orderdetails.quantity) as Total_Quantity from products natural join orderdetails group by orderdetails.ProductID order by orderdetails.ProductID desc
+***
+
+
+Q9
+select month(orders.OrderDate) as OrderMonth ,count(month(orders.OrderDate)) as Total_Orders from orders group by month(orders.orderdate) 
+***
+
+
+Q10
+select products.CategoryID,categories.CategoryName,sum(orderdetails.Quantity) as Total_SalesQuantity from categories natural join orderdetails natural join products group by categories.CategoryID
+***
+
+
+Q11
+ Select orders.EmployeeID,employees.LastName, count(orders.EmployeeID) as Total_Orders from orders natural join employees  group by orders.EmployeeID having Total_Orders >20 
+ ***
+
+
+ Q12
+  Select orderdetails.ProductID,products.ProductName,count(orderdetails.productID) as Total_Quantity from orderdetails  join products on orderdetails.ProductID=products.ProductID  group by orderdetails.ProductID ,products.ProductName having  count(orderdetails.ProductID)>50
+  ***
+
+
+  Q13
+Select year(orders.orderdate) as OrderYear,count(orders.OrderID) as Total_Orders From  orders group by OrderYear
+***
+
+
+Q14
+Select employees.EmployeeID,employees.LastName,count(orders.OrderID) as Total_Orders From employees natural join orders  group by orders.EmployeeID,employees.LastName
+***
+
+
+Q15
+ Select products.ProductID,products.ProductName from products join orderdetails on products.ProductID=orderdetails.ProductID  where orderdetails.OrderID is null group by products.productid,products.ProductName 
+ ***
+
+
+ Q16
+SELECT customers.Country, COUNT(orders.OrderID) AS Total_Orders FROM customers JOIN orders ON orders.CustomerID = customers.CustomerID GROUP BY customers.Country
+ ***
+
+
+ Q17
+ SELECT employees.EmployeeID, employees.LastName, COUNT(DISTINCT orderdetails.ProductID) AS Unique_Products_Count FROM employees JOIN orders ON employees.EmployeeID = orders.EmployeeID JOIN orderdetails ON orders.OrderID = orderdetails.OrderID GROUP BY employees.EmployeeID, employees.LastName
+ ***
+
+
+ Q18
+ Select shippers.shipperid,shippers.ShipperName,count(orders.shipperid) as Total_Orders from shippers join orders on shippers.shipperid=orders.shipperid group by orders.ShipperID
+ ***
+
+

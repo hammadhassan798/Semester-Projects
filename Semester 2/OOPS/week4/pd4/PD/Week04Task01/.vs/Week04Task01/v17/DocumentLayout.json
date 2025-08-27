@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OOPS\\week4\\pd4\\PD\\Week04Task01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{255683A3-B6F0-44BB-AAD8-D116222645C6}|Week04Task01.csproj|D:\\OOPS\\week4\\pd4\\PD\\Week04Task01\\ship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{255683A3-B6F0-44BB-AAD8-D116222645C6}|Week04Task01.csproj|solutionrelative:ship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{255683A3-B6F0-44BB-AAD8-D116222645C6}|Week04Task01.csproj|D:\\OOPS\\week4\\pd4\\PD\\Week04Task01\\angle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{255683A3-B6F0-44BB-AAD8-D116222645C6}|Week04Task01.csproj|solutionrelative:angle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{255683A3-B6F0-44BB-AAD8-D116222645C6}|Week04Task01.csproj|d:\\oops\\week4\\pd4\\pd\\week04task01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{255683A3-B6F0-44BB-AAD8-D116222645C6}|Week04Task01.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ship.cs",
+              "DocumentMoniker": "D:\\OOPS\\week4\\pd4\\PD\\Week04Task01\\Ship.cs",
+              "RelativeDocumentMoniker": "Ship.cs",
+              "ToolTip": "D:\\OOPS\\week4\\pd4\\PD\\Week04Task01\\Ship.cs",
+              "RelativeToolTip": "Ship.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwBUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-07T21:44:44.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Angle.cs",
+              "DocumentMoniker": "D:\\OOPS\\week4\\pd4\\PD\\Week04Task01\\Angle.cs",
+              "RelativeDocumentMoniker": "Angle.cs",
+              "ToolTip": "D:\\OOPS\\week4\\pd4\\PD\\Week04Task01\\Angle.cs",
+              "RelativeToolTip": "Angle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-07T21:17:07.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\OOPS\\week4\\pd4\\PD\\Week04Task01\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\OOPS\\week4\\pd4\\PD\\Week04Task01\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAkwAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-07T21:16:32.638Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

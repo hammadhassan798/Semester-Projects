@@ -1,0 +1,9 @@
+D:\OOPS\week3\PD3\reportgenerate\bin\Debug\reportgenerate.exe.config
+D:\OOPS\week3\PD3\reportgenerate\bin\Debug\reportgenerate.exe
+D:\OOPS\week3\PD3\reportgenerate\bin\Debug\reportgenerate.pdb
+D:\OOPS\week3\PD3\reportgenerate\obj\Debug\reportgenerate.csproj.AssemblyReference.cache
+D:\OOPS\week3\PD3\reportgenerate\obj\Debug\reportgenerate.Properties.Resources.resources
+D:\OOPS\week3\PD3\reportgenerate\obj\Debug\reportgenerate.csproj.GenerateResource.cache
+D:\OOPS\week3\PD3\reportgenerate\obj\Debug\reportgenerate.csproj.CoreCompileInputs.cache
+D:\OOPS\week3\PD3\reportgenerate\obj\Debug\reportgenerate.exe
+D:\OOPS\week3\PD3\reportgenerate\obj\Debug\reportgenerate.pdb

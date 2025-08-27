@@ -1,0 +1,24 @@
+Q1
+
+Select customers.customerID,customers.ContactName,orders.OrderID,orders.orderdate,shippers.shippername,customers.address As shipAddress
+from customers join orders on orders.customerID=customers.CustomerID join shippers on orders.ShipperID=shippers.ShipperID
+where orderdate like "%1996-08%";
+***
+
+Q2
+Select products.productID,products.productname,orders.orderID,orders.orderDate
+from products join orders on orders.ShipperID=products.SupplierID 
+where orders.OrderDate like "%1997-08-08%";
+***
+
+Q3
+Select customers.country 
+from customers
+natural join orders natural join orderdetails 
+natural join products natural join categories
+where categories.CategoryName ="beverages";
+***
+
+Q4
+
+

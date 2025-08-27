@@ -1,0 +1,7 @@
+D:\OOPS\pd1\p1task2\bin\Debug\p1task2.exe.config
+D:\OOPS\pd1\p1task2\bin\Debug\p1task2.exe
+D:\OOPS\pd1\p1task2\bin\Debug\p1task2.pdb
+D:\OOPS\pd1\p1task2\obj\Debug\p1task2.csproj.AssemblyReference.cache
+D:\OOPS\pd1\p1task2\obj\Debug\p1task2.csproj.CoreCompileInputs.cache
+D:\OOPS\pd1\p1task2\obj\Debug\p1task2.exe
+D:\OOPS\pd1\p1task2\obj\Debug\p1task2.pdb

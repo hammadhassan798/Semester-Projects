@@ -1,0 +1,29 @@
+Q1
+Select distinct Country As CountryList From customers
+***
+
+
+Q2
+Select FirstName,LastName From employees where (FirstName like '%a%' OR LastName like '%a%')AND NOT(FirstName like 'a%')
+***
+
+
+Q3
+Select SupplierName from suppliers Order by  SupplierName asc
+***
+
+
+Q4
+Select ShipperName From shippers Order by ShipperName asc
+***
+
+
+Q5
+Select CustomerName,Address From customers where Address like '%Str%'
+***
+
+
+Q6
+Select ProductName, Unit From products where unit like '% kg %' OR unit like '% g %'
+***
+

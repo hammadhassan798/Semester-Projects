@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant - Order Now</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color:white;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: grey;
+    color: #fff;
+    padding: 80px 0;
+    text-align: center;
+    font-size: larger;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav ul li {
+    display:contents;
+    font-size: larger;
+}
+
+nav ul li a {
+    color:black;
+    text-decoration: none;
+    padding: 10px 10px;
+}
+
+nav ul li a:hover {
+    background-color: #555;
+}
+
+.order-section {
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.order-form {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #efe7e7;
+    padding: 40px 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.order-form label {
+    display: flex;
+    margin-bottom: 10px;
+    font-weight: bold;
+    justify-content: center;
+}
+
+.order-form input, .order-form textarea {
+    width: 100%;
+    padding: 40px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    
+}
+
+.order-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor:pointer;
+}
+
+.order-form button:hover {
+    background-color: #555;
+    animation: move 2s linear infinite;
+}
+@keyframes move {
+    0%{
+        background-color: white;
+    }
+   40%{
+        padding-bottom: 50px;
+
+    }
+    
+}
+footer {
+    text-align: center;
+    padding: 10px 100px;
+    background-color: #333;
+    color: white;
+    position: relative;
+    bottom: 100;
+    width: 100%;
+}
+#logo{
+    padding: top 20px; ;
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Restaurant Name</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Order us</a></li>
+                <li><a href="#">Blogs</a></li>
+                <li><a href="#">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="order-section">
+        <h1>Order Now</h1>
+        <img id="logo"  src="logo.jpg">
+        <form action="#" method="POST" class="order-form">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Your Phone Number" required>
+
+            <label for="order">Your Order</label>
+            <textarea id="order" name="order" placeholder="Enter your order details" rows="5" required></textarea>
+
+            <button  type="submit" class="order-btn" onclick="alert('Are you sure ?')">Place Order</button>
+     
+            
+
+        </form>
+    </section>
+
+    <footer>
+        
+        <p>&copy; 2024 Restaurant Name. All rights reserved.</p>
+    </footer>
+</body>
+</html>

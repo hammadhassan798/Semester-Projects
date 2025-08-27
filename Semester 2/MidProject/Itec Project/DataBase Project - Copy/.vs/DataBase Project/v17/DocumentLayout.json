@@ -1,0 +1,428 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\ui\\signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:ui\\signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\ui\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:ui\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\ui\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:ui\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\ui\\role.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:ui\\role.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\ui\\committeemem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:ui\\committeemem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\ui\\committeemem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:ui\\committeemem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\ui\\committeemem.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:ui\\committeemem.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\ui\\committee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:ui\\committee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\ui\\committee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:ui\\committee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\ui\\committee.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:ui\\committee.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\bl\\committebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:bl\\committebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\ui\\sponsormang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:ui\\sponsormang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\ui\\adminmainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:ui\\adminmainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hp\\OneDrive\\Desktop\\ChotaBoss\\DataBase Project - Copy\\UI\\venders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\dl\\usersdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:dl\\usersdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\bl\\userbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:bl\\userbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\databasehelpper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:databasehelpper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|c:\\users\\hammad\\onedrive\\\u753B\u50CF\\midproject\\itec project\\database project - copy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\ui\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:ui\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\ui\\adminmainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21C9E53A-5E48-40E3-9D2B-7361A4A3FE19}|DataBase_Project.csproj|solutionrelative:ui\\adminmainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\project\\project\\DataBase Project - Copy\\venders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\project\\project\\DataBase Project - Copy\\signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hp\\OneDrive\\Desktop\\ChotaBoss\\DataBase Project - Copy\\DataBase Project.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SponsorMang.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\SponsorMang.cs",
+              "RelativeDocumentMoniker": "UI\\SponsorMang.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\SponsorMang.cs",
+              "RelativeToolTip": "UI\\SponsorMang.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAArwCgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T05:51:21.608Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\Role.cs",
+              "RelativeDocumentMoniker": "UI\\Role.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\Role.cs",
+              "RelativeToolTip": "UI\\Role.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T13:57:44.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Role.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\Role.cs",
+              "RelativeDocumentMoniker": "UI\\Role.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\Role.cs [Design]",
+              "RelativeToolTip": "UI\\Role.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T13:57:40.959Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Role.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\Role.Designer.cs",
+              "RelativeDocumentMoniker": "UI\\Role.Designer.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\Role.Designer.cs",
+              "RelativeToolTip": "UI\\Role.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T13:57:26.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CommitteeMem.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\CommitteeMem.cs",
+              "RelativeDocumentMoniker": "UI\\CommitteeMem.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\CommitteeMem.cs",
+              "RelativeToolTip": "UI\\CommitteeMem.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T13:57:01.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CommitteeMem.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\CommitteeMem.cs",
+              "RelativeDocumentMoniker": "UI\\CommitteeMem.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\CommitteeMem.cs [Design]",
+              "RelativeToolTip": "UI\\CommitteeMem.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T13:56:58.117Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CommitteeMem.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\CommitteeMem.Designer.cs",
+              "RelativeDocumentMoniker": "UI\\CommitteeMem.Designer.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\CommitteeMem.Designer.cs",
+              "RelativeToolTip": "UI\\CommitteeMem.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T13:56:44.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Committee.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\Committee.cs",
+              "RelativeDocumentMoniker": "UI\\Committee.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\Committee.cs",
+              "RelativeToolTip": "UI\\Committee.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T13:56:13.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Committee.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\Committee.cs",
+              "RelativeDocumentMoniker": "UI\\Committee.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\Committee.cs [Design]",
+              "RelativeToolTip": "UI\\Committee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T13:55:52.089Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Committee.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\Committee.Designer.cs",
+              "RelativeDocumentMoniker": "UI\\Committee.Designer.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\Committee.Designer.cs",
+              "RelativeToolTip": "UI\\Committee.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T13:55:44.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3fd5e0cc-709a-4f8c-94c3-7f0f8dff5bb2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UsersDL.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\DL\\UsersDL.cs",
+              "RelativeDocumentMoniker": "DL\\UsersDL.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\DL\\UsersDL.cs",
+              "RelativeToolTip": "DL\\UsersDL.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T14:14:45.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserBL.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\BL\\UserBL.cs",
+              "RelativeDocumentMoniker": "BL\\UserBL.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\BL\\UserBL.cs",
+              "RelativeToolTip": "BL\\UserBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T14:14:28.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\Form1.cs",
+              "RelativeDocumentMoniker": "UI\\Form1.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\Form1.cs",
+              "RelativeToolTip": "UI\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T09:09:25.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DataBaseHelpper.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\DataBaseHelpper.cs",
+              "RelativeDocumentMoniker": "DataBaseHelpper.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\DataBaseHelpper.cs",
+              "RelativeToolTip": "DataBaseHelpper.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwBMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T11:19:03.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "venders.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\ChotaBoss\\DataBase Project - Copy\\UI\\venders.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\hp\\OneDrive\\Desktop\\ChotaBoss\\DataBase Project - Copy\\UI\\venders.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\ChotaBoss\\DataBase Project - Copy\\UI\\venders.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\hp\\OneDrive\\Desktop\\ChotaBoss\\DataBase Project - Copy\\UI\\venders.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T15:38:51.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminMainPage.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\AdminMainPage.cs",
+              "RelativeDocumentMoniker": "UI\\AdminMainPage.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\AdminMainPage.cs",
+              "RelativeToolTip": "UI\\AdminMainPage.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAuwGcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T15:33:55.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T15:17:59.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SignIN.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\SignIN.cs",
+              "RelativeDocumentMoniker": "UI\\SignIN.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\SignIN.cs",
+              "RelativeToolTip": "UI\\SignIN.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwDUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T14:28:33.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DataBase Project.csproj",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\ChotaBoss\\DataBase Project - Copy\\DataBase Project.csproj",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\hp\\OneDrive\\Desktop\\ChotaBoss\\DataBase Project - Copy\\DataBase Project.csproj",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\ChotaBoss\\DataBase Project - Copy\\DataBase Project.csproj",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\hp\\OneDrive\\Desktop\\ChotaBoss\\DataBase Project - Copy\\DataBase Project.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-23T09:13:03.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CommitteBL.cs",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\BL\\CommitteBL.cs",
+              "RelativeDocumentMoniker": "BL\\CommitteBL.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\BL\\CommitteBL.cs",
+              "RelativeToolTip": "BL\\CommitteBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T09:14:43.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SignUP.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\SignUP.cs",
+              "RelativeDocumentMoniker": "UI\\SignUP.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\SignUP.cs [Design]",
+              "RelativeToolTip": "UI\\SignUP.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T09:08:58.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\Form1.cs",
+              "RelativeDocumentMoniker": "UI\\Form1.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\Form1.cs [Design]",
+              "RelativeToolTip": "UI\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T09:09:20.714Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AdminMainPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\AdminMainPage.cs",
+              "RelativeDocumentMoniker": "UI\\AdminMainPage.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\MidProject\\Itec Project\\DataBase Project - Copy\\UI\\AdminMainPage.cs [Design]",
+              "RelativeToolTip": "UI\\AdminMainPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T11:17:47.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "venders.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\project\\project\\DataBase Project - Copy\\venders.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\project\\project\\DataBase Project - Copy\\venders.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\project\\project\\DataBase Project - Copy\\venders.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\project\\project\\DataBase Project - Copy\\venders.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T15:38:46.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SignIN.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\project\\project\\DataBase Project - Copy\\SignIN.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\project\\project\\DataBase Project - Copy\\SignIN.cs",
+              "ToolTip": "C:\\Users\\hammad\\OneDrive\\\u753B\u50CF\\project\\project\\DataBase Project - Copy\\SignIN.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\project\\project\\DataBase Project - Copy\\SignIN.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T14:28:13.09Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

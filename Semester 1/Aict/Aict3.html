@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: red;
+        }
+        h2:hover{
+            background-color:burlywood ;
+            animation: mymove 5s infinite;
+
+        }
+        @keyframes mymove{
+            50% {padding-block:50px;}
+        }
+        .form_group{
+            text-align:auto;
+            margin-bottom: 20px;
+        }
+        .form_container{
+        width:50%;
+        padding: 90px;
+        margin: 90px;
+        margin-top: 50px;
+        background-color: blueviolet;
+        box-shadow:10px 10px 20px;
+        }
+        .form_group input[tyoe=submit]:hover{
+            background-color: grey;
+            width: 100px;
+        }
+        .form_group label{
+            display:block;
+            box-sizing:border-box;
+        }
+        .form_group:hover{
+            background-color: aquamarine;
+            padding-bottom: 50px;
+        }
+    </style>
+</head>
+<body>
+   <div class="form_container">
+    <div>
+        <h2>Student imformation </h2>
+        <form action="#" method="post">
+            <div class="form_group">
+                <label for="name">Full name </label><br>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form_group">
+                <label for="dob">Date Of Birth</label><br>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+            <div class="form_group">
+                <label for="Gender"> Gender</label><br>
+                <input type="text" id="Gender" name="Gender" required> 
+            </div>
+            <div class="form_group">
+                <label for="email">Email</label><br>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form_group">
+                <label for="phone_number">Phone number</label><br>
+                <input type="number" id="number" name="phone_number" required>
+            </div>
+            <div class="form_group">
+                <label for="address" >Address</label><br>
+                <input type="text" id="address" name="address" required>
+            </div>
+            <div class="form_group">
+                <label for="course">Course of study</label><br>
+                <input type="text" id="text" name="course" required>
+            </div>
+            <div class="form_group">
+                <label for="student">Student ID</label><br>
+                <input type="number" id="id" name="student" required>
+            </div><br>
+            <div class="form_group">
+                <input type="submit" value="submit">
+            </div><br><br>
+            <button>Click me</button>
+        </form>
+    </div>
+
+
+
+   </div>
+</body>
+</html>

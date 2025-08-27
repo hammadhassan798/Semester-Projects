@@ -1,0 +1,7 @@
+D:\OOPS\week3\PD3\gittest\bin\Debug\gittest.exe.config
+D:\OOPS\week3\PD3\gittest\bin\Debug\gittest.exe
+D:\OOPS\week3\PD3\gittest\bin\Debug\gittest.pdb
+D:\OOPS\week3\PD3\gittest\obj\Debug\gittest.csproj.AssemblyReference.cache
+D:\OOPS\week3\PD3\gittest\obj\Debug\gittest.csproj.CoreCompileInputs.cache
+D:\OOPS\week3\PD3\gittest\obj\Debug\gittest.exe
+D:\OOPS\week3\PD3\gittest\obj\Debug\gittest.pdb

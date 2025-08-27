@@ -1,0 +1,1144 @@
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+// global declarations
+
+string adminId = "hammad";
+string adminPassword = "hammad12";
+string courses[100] = {"programming fundamentals", "aict", "calculus", "discreate math "};
+string studentNames[100] = {"fahad", "omer", "hammad", "arsalan", "ahad"};
+string studentPasswords[100] = {"fahad12", "omer12", "hammad12", "arsalan12", "ahad12"};
+string studentAttendence[100] = {"10", "10", "10", "10", "10"};
+string studentGrade[100] = {"0", "0", "0", "0", "0"};
+string teacherPasswords[100] = {"awais12", "sana12", "waqas12", "hameed12", "tariq12"};
+string teacherNames[100] = {"awais", "sana", "waqas", "hameed", "tariq"};
+string role[100];
+int studentMarks[100][100];
+
+// functions prototypes of students
+
+int calculateTotalMarks(int numStudents, int numCourses);
+void enterStudentMarks();
+void viewMarksStudent();
+string studentgrade(int calulateTotalMarks);
+void singupStudent();
+int studentMainScreen();
+int studentMainMenu();
+bool isStudent();
+void printGrade();
+void printStudent();
+void enterStudent();
+void displayStudentAttendence();
+void displayStudentMarks();
+void signupoption();
+
+// function prototypes of admin
+
+int adminMainMenu();
+int adminMainScreen();
+bool isAdmin();
+void printAdminScreen();
+
+// function prototypes of teachers
+
+void signUpTeacher();
+int teacherMainMenu();
+int teacherMainScreen();
+bool isTeacher();
+void printTeacher();
+void enterTeacher();
+
+// maininterface
+
+int mainMenu();
+void printhead();
+
+void pauseScreen();
+
+// prototypes for student scholarships
+
+void printScholarMainMenu();
+int printScholarMainScreen();
+void printScholarShip();
+
+// main function
+
+int main()
+{
+    printhead();
+    cout << "Be aware entering any other option will cause an wrong output " << endl;
+    cout << "_______________________________________________________________" << endl;
+    int option;
+    while (true)
+    {
+        option = mainMenu();
+        if (option == 1)
+        {
+            system("cls");
+            if (isAdmin())
+            {
+                int option;
+                adminMainScreen();
+            }
+            else
+            {
+                cout << option << " admin name is not found " << endl;
+            }
+        }
+        else if (option == 2)
+        {
+            system("cls");
+            if (isStudent())
+            {
+                studentMainScreen();
+            }
+            else
+            {
+                cout << option << " Student name is not fount " << endl;
+            }
+        }
+        else if (option == 3)
+        {
+            system("cls");
+            if (isTeacher())
+            {
+                int option;
+                teacherMainScreen();
+            }
+            else
+            {
+                system("cls");
+                cout << option << " teacher name is not found " << endl;
+            }
+        }
+        else if (option == 4)
+        {
+            system("cls");
+            break;
+        }
+        else
+        {
+            system("cls");
+            cout << "You entered wrong option : " << option << endl;
+        }
+    }
+}
+
+int mainMenu()
+{
+    int option;
+    cout << "Enter one of the following options " << endl;
+    cout << "1.Are you Admin " << endl;
+    cout << "2.Are you a student " << endl;
+    cout << "3.Are you teacher " << endl;
+    cout << "4.Exit " << endl;
+    cout << "________________________________________________" << endl;
+    cin >> option;
+    return option;
+}
+
+// check the student is fount if not then give him chance to be sigin
+
+bool isStudent()
+{
+    string enterStudentId, entereStudentPassword;
+    cout << "Enter student Id : ";
+    cin >> enterStudentId;
+    cout << "Enter student password : ";
+    cin >> entereStudentPassword;
+    bool studentFound = false;
+    for (int i = 0; studentNames[i] != "\0"; i++)
+    {
+        if (enterStudentId == studentNames[i] && entereStudentPassword == studentPasswords[i])
+        {
+            studentFound = true;
+            return true;
+        }
+    }
+    char signup;
+    cout << "Student not found, want to signup ?(y/n) : ";
+    cin >> signup;
+    if (signup == 'y' || signup == 'Y')
+    {
+        singupStudent();
+        return true;
+    }
+    return false;
+}
+
+// check for admin if exist
+
+bool isAdmin()
+{
+    string enterAdminId, enterAdminPassword;
+    cout << "Enter Admin ID:";
+    cin >> enterAdminId;
+    cout << "Enter AdminPassword: ";
+    cin >> enterAdminPassword;
+    if (adminId == enterAdminId && adminPassword == enterAdminPassword)
+    {
+        return true;
+    }
+    return false;
+}
+
+// check for teacher if exist else give him option to login
+
+bool isTeacher()
+{
+    string enterTeacherId, enterTeacherPassword;
+    cout << "Enter teacher ID : ";
+    cin >> enterTeacherId;
+    cout << "Enter teacher password : ";
+    cin >> enterTeacherPassword;
+    bool teacherFound = false;
+    for (int i = 0; teacherNames[i] != "\0"; i++)
+    {
+        if (enterTeacherId == teacherNames[i] && enterTeacherPassword == teacherPasswords[i])
+        {
+            return true;
+        }
+    }
+    char signupTeacher;
+    cout << "Teacher not found of name : " << enterTeacherId << endl;
+    cout << "You want to sigup an account (y/n) : ";
+    cin >> signupTeacher;
+    if (signupTeacher == 'y' || signupTeacher == 'Y')
+    {
+        signUpTeacher();
+        return true;
+    }
+    return false;
+}
+
+// for admin options
+
+int adminMainMenu()
+{
+    int option;
+    cout << "1.View Teachers " << endl;
+    cout << "2.View Students " << endl;
+    cout << "3.Delete Teachers " << endl;
+    cout << "4.Delete Students " << endl;
+    cout << "5.Enter New Teacher " << endl;
+    cout << "6.Enter New Student " << endl;
+    cout << "7.Exit " << endl;
+    cout << "_________________________________________________" << endl;
+    cout << "Enter option : ";
+
+    cin >> option;
+    return option;
+}
+
+// for admin main purpose
+
+int adminMainScreen()
+{
+    system("cls");
+    printAdminScreen();
+    int option;
+    while (true)
+    {
+        option = adminMainMenu();
+        if (option == 1)
+        {
+            system("cls");
+            cout << setw(30) << "Teacher Names" << setw(30) << "Teacher Passwords " << endl;
+            for (int i = 0; teacherNames[i] != "\0"; i++)
+            {
+                cout << setw(30) << teacherNames[i] << setw(30) << teacherPasswords[i] << endl;
+            }
+        }
+        else if (option == 2)
+        {
+            system("cls");
+            cout << setw(30) << "Student Names" << setw(30) << "Student Passwords " << endl;
+            for (int i = 0; studentNames[i] != "\0"; i++)
+            {
+                cout << setw(30) << studentNames[i] << setw(30) << studentPasswords[i] << endl;
+            }
+        }
+        else if (option == 3)
+        {
+            system("cls");
+            string delTeacher;
+            cout << "Enter the name of teacher your want to delete : ";
+            cin >> delTeacher;
+            bool foundTeacher = false;
+            for (int i = 0; teacherNames[i] != "\0"; i++)
+            {
+                if (delTeacher == teacherNames[i])
+                {
+                    foundTeacher = true;
+                    for (int x = i; teacherNames[x] != "\0"; x++)
+                    {
+                        teacherNames[x] = teacherNames[x + 1];
+                        teacherPasswords[x] = teacherPasswords[x + 1];
+                    }
+                    break;
+                }
+            }
+            if (foundTeacher)
+            {
+                cout << delTeacher << " is deleted " << endl;
+            }
+            else
+            {
+                cout << delTeacher << " does not found " << endl;
+            }
+        }
+        else if (option == 4)
+        {
+            system("cls");
+            string delStudent;
+            cout << "Enter the name of student your want to delete : ";
+            cin >> delStudent;
+            bool foundStudent = false;
+            for (int i = 0; studentNames[i] != "\0"; i++)
+            {
+                if (delStudent == studentNames[i])
+                {
+                    foundStudent = true;
+                    for (int x = i; studentNames[x] != "\0"; x++)
+                    {
+                        studentNames[x] = studentNames[x + 1];
+                        studentPasswords[x] = studentPasswords[x + 1];
+                        studentGrade[x] = studentGrade[x + 1];
+                        for (int y = 0; y < 100; y++)
+                        {
+                            studentMarks[x][y] = studentMarks[x + 1][y];
+                        }
+                    }
+                    break;
+                }
+            }
+            if (foundStudent)
+            {
+                cout << delStudent << " is deleted " << endl;
+            }
+            else
+            {
+                cout << delStudent << " does not found " << endl;
+            }
+        }
+        else if (option == 5)
+        {
+            system("cls");
+            enterTeacher();
+        }
+        else if (option == 6)
+        {
+            system("cls");
+            enterStudent();
+        }
+        else if (option == 7)
+        {
+            system("cls");
+            break;
+        }
+        else
+        {
+            system("cls");
+            cout << "Invalid number entered : " << option << endl;
+        }
+    }
+}
+
+// for student grades
+
+string studentgrade(int calculateTotalMarks)
+{
+    if (calculateTotalMarks >= 90 && calculateTotalMarks < 100)
+    {
+        return "A";
+    }
+    if (calculateTotalMarks >= 80 && calculateTotalMarks < 90)
+    {
+        return "B";
+    }
+    if (calculateTotalMarks >= 70 && calculateTotalMarks < 80)
+    {
+        return "C";
+    }
+    if (calculateTotalMarks >= 60 && calculateTotalMarks < 70)
+    {
+        return "D";
+    }
+    if (calculateTotalMarks >= 50 && calculateTotalMarks < 60)
+    {
+        return "E";
+    }
+    if (calculateTotalMarks >= 40 && calculateTotalMarks < 50)
+    {
+        return "F";
+    }
+
+    else
+    {
+        return "f";
+    }
+}
+
+// for student attendence
+
+void displayStudentAttendence()
+{
+    cout << setw(20) << left << "Student Name" << setw(20) << "Attendance" << setw(20) << "Course" << endl;
+    cout << string(60, '-') << endl;
+
+    for (int i = 0; studentNames[i] != "\0"; i++)
+    {
+        for (int j = 0; courses[j] != "\0"; j++)
+        {
+            cout << setw(20) << left << studentNames[i] << setw(20) << studentAttendence[i] << setw(20) << courses[j] << endl;
+        }
+        cout << string(60, '-') << endl; // Divider between students
+    }
+}
+
+// for student marks display
+
+void displayStudentMarks()
+{
+    cout << setw(20) << left << "Student Name" << setw(20) << "Marks" << setw(20) << "Course" << endl;
+    cout << string(60, '-') << endl;
+
+    for (int i = 0; studentNames[i] != "\0"; i++)
+    {
+        for (int j = 0; courses[j] != "\0"; j++)
+        {
+            cout << setw(20) << left << studentNames[i] << setw(20) << studentMarks[i][j] << setw(20) << courses[j] << endl;
+        }
+        cout << string(60, '-') << endl; // Divider between students
+    }
+}
+
+// for enter new student
+
+void enterStudent()
+{
+    string studentName, studentPassword;
+    cout << "Enter student name : ";
+    cin.ignore();
+    getline(cin, studentName);
+    cout << "Enter student password : ";
+    cin.ignore();
+    getline(cin, studentPassword);
+    bool studentFound = false;
+    for (int i = 0; studentNames[i] != "\0"; i++)
+    {
+        if (studentName == studentNames[i] || studentPassword == studentPasswords[i])
+        {
+            studentFound = true;
+            cout << studentName << " is already exist with password " << studentPassword << endl;
+            break;
+        }
+    }
+    int studentIndx = 0;
+    while (studentNames[studentIndx] != "\0")
+    {
+        studentIndx++;
+    }
+    if (studentFound == false)
+    {
+        studentNames[studentIndx] = studentName;
+        studentPasswords[studentIndx] = studentPassword;
+        cout << studentName << " is added with password " << studentPassword << endl;
+        adminMainScreen();
+    }
+}
+// for signupstudents if exist else registerion
+
+void singupStudent()
+{
+    bool studentExist = false;
+    string newStudentName, newStudentPassword;
+    cout << "Enter your name : ";
+    cin.ignore();
+    getline(cin, newStudentName);
+    cout << "Enter your password : ";
+    cin.ignore();
+    getline(cin, newStudentPassword);
+    for (int i = 0; studentNames[i] != "\0"; i++)
+    {
+        if (newStudentName == studentNames[i] || newStudentPassword == studentPasswords[i])
+        {
+            studentExist = true;
+            cout << "Already Exist with this attributes : " << newStudentName << " and student Id is : " << studentPasswords << endl;
+            break;
+        }
+    }
+    if (studentExist == false)
+    {
+        int studentIndx = 0;
+        while (studentNames[studentIndx] != "\0")
+        {
+            studentIndx++;
+        }
+        studentNames[studentIndx] = newStudentName;
+        studentPasswords[studentIndx] = newStudentPassword;
+        studentAttendence[studentIndx] = "0";
+        studentGrade[studentIndx] = "fail";
+        for (int i = 0; i < 100; i++)
+        {
+            studentMarks[studentIndx][i] = 0; // Initialize marks to 0
+        }
+        cout << "Student account created successfully " << endl;
+        pauseScreen();
+        studentMainScreen();
+    }
+}
+
+// student main purpose
+
+int studentMainScreen()
+{
+    system("cls");
+    printStudent();
+
+    int option;
+    while (true)
+    {
+        option = studentMainMenu();
+        if (option == 1)
+        {
+            system("cls");
+            cout << "Courses of the semester are : " << endl;
+            for (int i = 0; courses[i] != "\0"; i++)
+            {
+                cout << setw(15) << courses[i] << endl;
+            }
+        }
+        else if (option == 2)
+        {
+            system("cls");
+
+            displayStudentAttendence();
+        }
+        else if (option == 3)
+        {
+            system("cls");
+
+            displayStudentMarks();
+        }
+        else if (option == 4)
+        {
+            system("cls");
+
+            printGrade();
+            cout << setw(30) << "Courses" << setw(30) << "Grade" << endl;
+            for (int i = 0; studentNames[i] != "\0"; i++)
+            {
+                int totalMarks = 0;
+                for (int j = 0; courses[j] != "\0"; j++)
+                {
+                    totalMarks += studentMarks[i][j];
+                }
+                string grade = studentgrade(totalMarks);
+                cout << setw(30) << studentNames[i] << setw(30) << grade << endl;
+            }
+        }
+        else if (option == 5)
+        {
+            system("cls");
+
+            printScholarMainScreen();
+        }
+        else if (option == 6)
+        {
+            system("cls");
+
+            break;
+        }
+        else
+        {
+            system("cls");
+
+            cout << "You entered wrong option : " << option << endl;
+        }
+    }
+}
+
+// FOR STUDENT OPTIONS
+
+int studentMainMenu()
+{
+    int option;
+    cout << "Enter one of the following options : " << endl;
+    cout << "1.Courses " << endl;
+    cout << "2. Attendence " << endl;
+    cout << "3.Marks " << endl;
+    cout << "4. Grade " << endl;
+    cout << "5.ScholarShips. " << endl;
+    cout << "  6.Exit .   " << endl;
+    cout << "______________________________________________________" << endl;
+    cin >> option;
+    return option;
+}
+
+// FOR TEACHER OPTIONS
+
+int teacherMainMenu()
+{
+    int option;
+    cout << "Enter one of the following options : " << endl;
+    cout << "1.Delete Students " << endl;
+    cout << "2.View Students " << endl;
+    cout << "3.View Marks of students ." << endl;
+    cout << "4.Enter Attendence of Students ." << endl;
+    cout << "5.Enter Marks of the students . " << endl;
+    cout << "6.Exit ." << endl;
+    cout << "_________________________________________________________" << endl;
+    cin >> option;
+    return option;
+}
+
+// CALCULTING MARKS OF STUDENT
+
+int calculateTotalMarks(int numStudents, int numCourses)
+{
+    for (int i = 0; studentNames[i] != "\0"; i++)
+    {
+        int total = 0;
+        for (int j = 0; courses[j] != "\0"; j++)
+        {
+            total += studentMarks[i][j]; // Add marks for each subject
+        }
+        cout << "Total marks for " << studentNames[i] << ": " << total << endl;
+    }
+}
+
+// FOR TEACHER WHO ENRER MARKS OF EACH STUDENT
+
+void enterStudentMarks()
+{
+    string teacherSubject;
+    cout << "Enter your subject : ";
+    cin.ignore();
+    getline(cin, teacherSubject);
+    bool foundSubject = false;
+    for (int i = 0; courses[i] != "\0"; i++)
+    {
+        if (teacherSubject == courses[i])
+        {
+            foundSubject = true;
+            for (int x = 0; studentNames[x] != "\0"; x++)
+            {
+                cout << "Enter marks of the student  " << studentNames[x] << " of subject " << courses[i];
+                cin >> studentMarks[i][x];
+            }
+            cout << endl;
+        }
+    }
+}
+
+// FOR DISPLAY STUDENT MAARKS
+
+void viewMarksStudent()
+{
+    string viewSubject;
+    cout << "Enter your subject : ";
+    cin.ignore();
+    getline(cin, viewSubject);
+    bool studentFound = false;
+    for (int i = 0; courses[i] != "\0"; i++)
+    {
+        if (viewSubject == courses[i])
+        {
+            cout << "Marks of the students in " << viewSubject << endl;
+            cout << viewSubject << endl;
+            for (int x = 0; studentNames[x] != "\0"; x++)
+            {
+                cout << setw(30) << studentNames[x] << setw(30) << studentMarks[i][x] << endl;
+            }
+            break;
+        }
+    }
+}
+
+// FOR TEACHER EXISTANCE IF NO THEN REGISTRATION
+void signUpTeacher()
+{
+    bool teacherFound = false;
+    string newTeacherName, NewTeacherPassword;
+    cout << "Enter your name : ";
+    cin.ignore();
+    getline(cin, newTeacherName);
+    cout << "Enter your pasword : ";
+    cin.ignore();
+    getline(cin, NewTeacherPassword);
+    for (int i = 0; teacherNames[i] != "\0"; i++)
+    {
+        if (newTeacherName == teacherNames[i] && NewTeacherPassword == teacherPasswords[i])
+        {
+            teacherFound = true;
+            cout << teacherNames[i] << " is already exist " << endl;
+            break;
+        }
+    }
+    if (teacherFound == false)
+    {
+        int teacherIndx;
+        for (teacherIndx = 0; teacherNames[teacherIndx] != "\0"; teacherIndx++)
+        {
+            // find the empy index;
+        }
+        teacherNames[teacherIndx] = newTeacherName;
+        teacherPasswords[teacherIndx] == NewTeacherPassword;
+        cout << "  New Teacher account has been created sucessfully;  " << endl;
+        pauseScreen();
+        teacherMainScreen();
+    }
+}
+
+// FOR ADMIN WHO ENTERED NEW TEACHER
+
+void enterTeacher()
+{
+    string teacherName, teacherPassword;
+    cout << "Enter teacher name : ";
+    cin.ignore();
+    getline(cin, teacherName);
+    cout << "Enter teacher password : ";
+    cin.ignore();
+    getline(cin, teacherPassword);
+    bool teacherFound = false;
+    for (int i = 0; teacherNames[i] != "\0"; i++)
+    {
+        if (teacherNames[i] == teacherName || teacherPassword == teacherPasswords[i])
+        {
+            teacherFound = true;
+            cout << teacherNames[i] << " is already exist " << endl;
+            break;
+        }
+    }
+    int teacherIndx = 0;
+    while (teacherNames[teacherIndx] != "\0")
+    {
+        teacherIndx++;
+    }
+    if (teacherFound == false)
+    {
+        teacherNames[teacherIndx] = teacherName;
+        teacherPasswords[teacherIndx] = teacherPassword;
+        cout << teacherName << " with password " << teacherPassword << " entered sucessfully " << endl;
+        cout << "_____________________________________________" << endl;
+        adminMainScreen();
+    }
+}
+
+// FOR TEACHER MAIN PURPOSE
+
+int teacherMainScreen()
+{
+    system("cls");
+    printTeacher();
+    int option;
+    while (true)
+    {
+        option = teacherMainMenu();
+        if (option == 1)
+        {
+            system("cls");
+
+            string delStudent;
+            cout << "Enter the name of student your want to delete : ";
+            cin >> delStudent;
+            bool foundStudent = false;
+            for (int i = 0; studentNames[i] != "\0"; i++)
+            {
+                if (delStudent == studentNames[i])
+                {
+                    foundStudent = true;
+                    for (int x = i; studentNames[x] != "\0"; x++)
+                    {
+                        studentNames[x] = studentNames[x + 1];
+                        studentPasswords[x] = studentPasswords[x + 1];
+                        studentGrade[x] = studentGrade[x + 1];
+                        for (int y = 0; y < 100; y++)
+                        {
+                            studentMarks[x][y] = studentMarks[x + 1][y];
+                        }
+                    }
+                    break;
+                }
+            }
+            if (foundStudent)
+            {
+                cout << delStudent << " is deleted " << endl;
+            }
+            else
+            {
+                cout << delStudent << " does not found " << endl;
+            }
+        }
+        else if (option == 2)
+        {
+            system("cls");
+
+            cout << setw(30) << "Student Names" << setw(30) << "Student Passwords " << endl;
+            for (int i = 0; studentNames[i] != "\0"; i++)
+            {
+                cout << setw(30) << studentNames[i] << setw(30) << studentPasswords[i] << endl;
+            }
+        }
+        else if (option == 3)
+        {
+            system("cls");
+
+            viewMarksStudent();
+            // cout << "Enter Marks of the Students : " << endl;
+            // for (int i = 0; courses[i] != "\0"; i++)
+            // {
+            //     cout << "Enter marks of : " << courses[i] << endl;
+            //     for (int x = 0; studentNames[x] != "\0"; x++)
+            //     {
+            //         cout << "Enter " << studentNames[x] << " marks in " << courses[i];
+            //         cin >> studentMarks[x][i];
+            //     }
+            //     cout << endl;
+            // }
+        }
+        else if (option == 4)
+        {
+            system("cls");
+
+            cout << "Enter Attendence of the Students : " << endl;
+            for (int i = 0; courses[i] != "\0"; i++)
+            {
+                cout << "Enter Attendence of : " << courses[i] << endl;
+                for (int x = 0; studentNames[x] != "\0"; x++)
+                {
+                    cout << "Enter " << studentNames[x] << " Attendence in " << courses[i];
+                    cin >> studentAttendence[x];
+                }
+                cout << endl;
+            }
+        }
+        else if (option == 5)
+        {
+            system("cls");
+
+            enterStudentMarks();
+        }
+        else if (option == 6)
+        {
+            system("cls");
+
+            break;
+        }
+        else
+        {
+            system("cls");
+
+            cout << "You entered wrong option : " << option << endl;
+        }
+    }
+}
+void signupMenu()
+{
+    cout << "1.Sign up . " << endl;
+    cout << "2.Sign in .  " << endl;
+    cout << "3.Exit ." << endl;
+}
+void signupScreen()
+{
+    string foundName, foundPassword;
+    cout << "Enter your name : " << endl;
+    cin.ignore();
+    getline(cin, foundName);
+    cout << "Enter your password : " << endl;
+    cin.ignore();
+    getline(cin, foundPassword);
+    for (int i = 0; studentNames[i] != "\0"; i++)
+    {
+        if (foundName == studentNames[i] && foundPassword == studentPasswords[i])
+        {
+            studentMainMenu();
+            break;
+        }
+    }
+    for (int i = 0; teacherNames[i] != "\0"; i++)
+    {
+        if (foundName == teacherNames[i] && foundPassword == studentPasswords[i])
+        {
+            teacherMainMenu();
+            break;
+        }
+    }
+    for (int i = 0; i < 1; i++)
+    {
+        if (foundName == adminId && foundPassword == adminPassword)
+        {
+            adminMainMenu();
+            break;
+        }
+    }
+}
+
+// FOR SCHOLARSHIPS MENU
+
+void printScholarMainMenu()
+{
+
+    cout << "1.Merit Base ScholarShip . " << endl;
+    cout << "2.Need Base ScholarShip .  " << endl;
+    cout << "3.Exit . " << endl;
+}
+
+// FOR SCHOLARSHIPS PURPOSE
+
+int printScholarMainScreen()
+{
+    system("cls");
+    printScholarShip();
+    while (true)
+    {
+
+        int option;
+        cout << "_________________________________________" << endl;
+        cout << "Enter one of the above options : " << endl;
+
+        printScholarMainMenu();
+        cin >> option;
+        if (option == 1)
+        {
+            system("cls");
+
+            int option1;
+            cout << "1.matric 90 percent marks " << endl;
+            cout << "2.inter 90 percent marks " << endl;
+            cin >> option1;
+            if (option1 == 1)
+            {
+                system("cls");
+
+                cout << "Submitted" << endl;
+            }
+            else if (option1 == 2)
+            {
+                system("cls");
+
+                cout << "Submitted " << endl;
+            }
+            else if (option == 3)
+            {
+                system("cls");
+
+                break;
+            }
+            else
+            {
+                system("cls");
+
+                cout << "Wrong input " << endl;
+            }
+        }
+        else if (option == 2)
+        {
+            int option2;
+            cout << "1.Orphan " << endl;
+            cout << "2.special " << endl;
+            cin >> option2;
+            if (option2 == 1)
+            {
+                system("cls");
+
+                cout << "Submitted " << endl;
+            }
+            else if (option2 == 2)
+            {
+                system("cls");
+
+                cout << "Submitted " << endl;
+            }
+        }
+        else if (option == 3)
+        {
+            system("cls");
+
+            break;
+        }
+        else
+        {
+            system("cls");
+
+            cout << "Wrong option " << endl;
+        }
+    }
+}
+
+void pauseScreen()
+{
+    cout << "\nPress Enter to continue.... ";
+    cin.ignore();
+    cin.get();
+}
+// PRINT MAIN INTERFERENCE
+
+void printhead()
+{
+    cout << R"(  
+                +----------------------------------+
+                |                                  |
+                |                                  |
+                |                                  |
+                |                                  |
+                |                                  |
+                |      _       __  __   ____       |
+                |     | |     |  \/  | / ___|      |
+                |     | |     | |\/| | \___ \      |
+                |     | |___  | |  | |  ___) |     |
+                |     |_____| |_|  |_| |____/      |
+                |                                  |
+                |                                  |
+                |                                  |
+                |                                  |
+                |                                  |
+                +----------------------------------+
+                       
+                        )"
+         << endl;
+
+    cout << "_______________________________________________________________________________________________________" << endl;
+}
+// PRINT GRADING LOGO
+
+void printGrade()
+{
+    cout << R"(
+                         -------------------------------------
+                         #  Student                          # 
+                         #   Grading                         #
+                         #          System                   #   
+                         # ----------------------------------#
+    )";
+
+    cout << endl;
+    cout << "_______________________________________________________________________________________________________" << endl;
+}
+
+// PRINT ADMIN LOGO
+
+void printAdminScreen()
+{
+    cout << R"(
+    
+    #############################################################################
+    #                                      ___      _   _                       # 
+    #            / \    |  _ \  |  \/  |  |_ _|    | \ | |                      #                         
+    #            / _ \   | | |   | |\/|    ||      |  \| |                      #                         
+    #           / ___ \  | |_|   | |  |    ||      | |\  |                      #                        
+    #         /_/_ _\_\  ____/  |_|__|_|  |___|    |_| \_|                      #
+    #                                                                           #
+    #                                                                           #
+    #                                                                           #
+    #                                                                           #
+    #                                                                           #
+    #                                                                           #
+    #                                                                           #
+    #  |_ _| \ | |_   _| ____|  _ \|  ___| ____|  _ \| ____| \ | |/ ___| ____|  #
+    #   | ||  \| | | | |  _| | |_) | |_  |  _| | |_) |  _| |  \| | |   |  _|    #
+    #   | || |\  | | | | |___|  _ <|  _| | |___|  _ <| |___| |\  | |___| |___   #
+    #  |___|_| \_| |_| |_____|_| \_\_|   |_____|_| \_\_____|_| \_|\____|_____|  #
+    #                                                                           #
+    #                                                                           #
+    #                                                                           #
+    #                                                                           #
+    #############################################################################                                                                          #
+                                    
+    )";
+
+    cout << endl;
+    cout << "_______________________________________________________________________________________________________" << endl;
+}
+
+// PRINT TEACHER LOGO
+
+void printTeacher()
+{
+    cout << R"(
+    
+    ############################################################################################
+    #                                                                                          #
+    #             |_   _| ____|  / \  / ___| | | | ____|  _ \                                  #
+    #               | | |  _|   / _ \| |   | |_| |  _| | |_) |                                 #
+    #               | | | |___ / ___ \ |___|  _  | |___|  _ <                                  #
+    #               |_| |_____/_/   \_\____|_| |_|_____|_| \_\                                 #
+    #                                                                                          #
+    #                                                                                          #
+    #                                                                                          #
+    #                                                                                          #
+    #                                                                                          #
+    #                                                                                          #
+    #                                                                                          #
+    #                                                                                          #
+    #  ___ _   _ _____ _____ ____  _____ _____ ____  ____  _____ _   _  ____ _____             #
+    # |_ _| \ | |_   _| ____|  _ \|  ___| ____|  _ \|  _ \| ____| \ | |/ ___| ____|            #
+    #  | ||  \| | | | |  _| | |_) | |_  |  _| | |_) | |_) |  _| |  \| | |   |  _|              #
+    #  | || |\  | | | | |___|  _ <|  _| | |___|  _ <|  _ <| |___| |\  | |___| |___             #
+    #  |___|_| \_| |_| |_____|_| \_\_|   |_____|_| \_\_| \_\_____|_| \_|\____|_____|           #
+    #                                                                                          #      
+    #                                                                                          #
+    ############################################################################################
+                                                           
+    )";
+
+    cout << endl;
+    cout << "_______________________________________________________________________________________________________" << endl;
+}
+
+// PRINT STUDENT LOGO
+
+void printStudent()
+{
+    cout << R"(
+    
+    ######################################
+    #                                    #
+    #       STUDENT                      # 
+    #                                    #
+    #       INTERFERRENCE                #
+    #                                    #
+    #                                    #
+    #                                    #
+    #                PAGE                #
+    #                                    #
+    #                                    #
+    #      INTERFACE                     #
+    #                                    #
+    #                                    #
+    #                                    #
+    ######################################
+                                 
+    )";
+    cout << endl;
+    cout << "_______________________________________________________________________________________________________" << endl;
+}
+
+// PRINT LOGO FOR SCHOLARSHIPS
+
+void printScholarShip()
+{
+    cout << R"(
+    
+    ######################################
+    #                                    #
+    #       STUDENT                      # 
+    #                                    #
+    #       SCHOLARSHIPS                 #
+    #                                    #
+    #                                    #
+    #                                    #
+    #                PAGE                #
+    #                                    #
+    #                                    #
+    #    INTERFACE                       #
+    #                                    #
+    #                                    #
+    #                                    #
+    ######################################
+      
+    )";
+}

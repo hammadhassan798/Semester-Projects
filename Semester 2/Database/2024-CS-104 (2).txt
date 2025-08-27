@@ -1,0 +1,63 @@
+Q1
+Select products.ProductName From products where products.productid not in (Select orderdetails.productid from orderdetails)
+***
+
+
+Q2
+Select customers.CustomerName From customers where customers.CustomerID not in (select orders.CustomerID from orders)
+***
+
+
+Q3
+Select suppliers.SupplierName from suppliers where suppliers.SupplierID in (select products.supplierid from products where products.CategoryID in (select categories.CategoryID from categories where categories.CategoryName="SeaFood")) 
+***
+
+
+Q4
+ Select customers.CustomerName from customers where customers.customerid in (Select orders.customerid from orders	where orders.orderid in (Select orderdetails.OrderID from orderdetails where orderdetails.ProductID in(select products.productid from products where products.SupplierID in(select suppliers.SupplierID from suppliers where customers.city=suppliers.City))))
+ ***
+
+
+ Q5
+ Select products.productName,products.CategoryID from products where products.CategoryID in (select categories.CategoryID from categories where products.Price=(Select max(products.price) from PRODUCTS where products.CategoryID=categories.CategoryID))
+ ***
+
+
+ Q6
+ Select orders.orderid from orders where orders.OrderID in( select orderdetails.OrderID from orderdetails where 100<(select sum(Quantity) from orderdetails where orderdetails.orderid=orders.OrderID))
+ ***
+
+
+ Q7
+  Select suppliers.SupplierName from suppliers where suppliers.SupplierID in (select products.SupplierID from products where products.productid in (Select orderdetails.ProductID from orderdetails where orderdetails.OrderID in (select orders.orderid from orders where orders.CustomerID in (Select customers.CustomerID from customers where suppliers.country=customers.country))))
+  ***
+
+
+ Q8
+Select employees.Firstname,employees.LastName from employees where  employees.EmployeeID in (select orders.EmployeeID from orders where 5 < (select count(customerid) from orders as o1 where orders.employeeID=o1.EmployeeID ))
+***
+
+
+Q9
+ Select products.productname,products.price from products  where products.price=(select max(products.price) from products )
+***
+
+
+Q10
+ Select employees.FirstName,employees.LastName from employees where employees.EmployeeID in(Select orders.employeeid from orders where year(orders.orderdate)=1997 )
+***
+
+
+Q11
+Select orders.orderid from orders where orders.orderid in (Select orderdetails.OrderID from orderdetails where orderdetails.ProductID in (select products.productid from products where products.price >50))
+***
+
+
+Q12
+Select suppliers.SupplierName from suppliers where 1 = (Select count(products.SupplierID) from products where products.supplierid =suppliers.SupplierID)
+ ***
+
+
+ Q13
+ Select employees.FirstName,employees.LastName from employees  where employees.EmployeeID in (select orders.EmployeeID from  orders where orders.orderid in (select orderdetails.OrderID from orderdetails where orderdetails.productid in (select products.ProductID from products where products.productname like '%Chai%')))
+ ***

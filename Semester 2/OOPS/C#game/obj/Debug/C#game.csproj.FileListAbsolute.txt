@@ -1,0 +1,7 @@
+D:\OOPS\db\C#game\bin\Debug\C#game.exe.config
+D:\OOPS\db\C#game\bin\Debug\C#game.exe
+D:\OOPS\db\C#game\bin\Debug\C#game.pdb
+D:\OOPS\db\C#game\obj\Debug\C#game.csproj.AssemblyReference.cache
+D:\OOPS\db\C#game\obj\Debug\C#game.csproj.CoreCompileInputs.cache
+D:\OOPS\db\C#game\obj\Debug\C#game.exe
+D:\OOPS\db\C#game\obj\Debug\C#game.pdb

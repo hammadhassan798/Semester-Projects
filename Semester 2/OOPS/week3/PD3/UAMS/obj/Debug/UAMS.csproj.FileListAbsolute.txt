@@ -1,0 +1,7 @@
+D:\OOPS\week3\PD3\UAMS\bin\Debug\UAMS.exe.config
+D:\OOPS\week3\PD3\UAMS\bin\Debug\UAMS.exe
+D:\OOPS\week3\PD3\UAMS\bin\Debug\UAMS.pdb
+D:\OOPS\week3\PD3\UAMS\obj\Debug\UAMS.csproj.AssemblyReference.cache
+D:\OOPS\week3\PD3\UAMS\obj\Debug\UAMS.csproj.CoreCompileInputs.cache
+D:\OOPS\week3\PD3\UAMS\obj\Debug\UAMS.exe
+D:\OOPS\week3\PD3\UAMS\obj\Debug\UAMS.pdb

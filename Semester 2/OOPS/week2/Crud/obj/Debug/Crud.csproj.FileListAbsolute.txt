@@ -1,0 +1,7 @@
+D:\OOPS\pd1\Crud\bin\Debug\Crud.exe.config
+D:\OOPS\pd1\Crud\bin\Debug\Crud.exe
+D:\OOPS\pd1\Crud\bin\Debug\Crud.pdb
+D:\OOPS\pd1\Crud\obj\Debug\Crud.csproj.AssemblyReference.cache
+D:\OOPS\pd1\Crud\obj\Debug\Crud.csproj.CoreCompileInputs.cache
+D:\OOPS\pd1\Crud\obj\Debug\Crud.exe
+D:\OOPS\pd1\Crud\obj\Debug\Crud.pdb

@@ -1,0 +1,7 @@
+D:\OOPS\lab2\calculator\bin\Debug\calculator.exe.config
+D:\OOPS\lab2\calculator\bin\Debug\calculator.exe
+D:\OOPS\lab2\calculator\bin\Debug\calculator.pdb
+D:\OOPS\lab2\calculator\obj\Debug\calculator.csproj.AssemblyReference.cache
+D:\OOPS\lab2\calculator\obj\Debug\calculator.csproj.CoreCompileInputs.cache
+D:\OOPS\lab2\calculator\obj\Debug\calculator.exe
+D:\OOPS\lab2\calculator\obj\Debug\calculator.pdb
